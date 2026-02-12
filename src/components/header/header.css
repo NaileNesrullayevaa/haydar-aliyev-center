@@ -1,0 +1,81 @@
+.header {
+  -webkit-backdrop-filter: blur(4px);
+          backdrop-filter: blur(4px);
+}
+.header ul li {
+  position: relative;
+}
+.header ul li a.before {
+  font-weight: 400;
+}
+.header ul li a.before::before {
+  width: 100%;
+}
+.header ul li a::before {
+  content: "";
+  position: absolute;
+  border-bottom: 2px solid #E4C066;
+  width: 0%;
+  top: 240%;
+}
+.header ul li ul li a::before {
+  display: none;
+}
+.header ul li ul li a.bold {
+  font-weight: 400;
+}
+.header ul li ul li a.normal {
+  font-weight: 300;
+}
+
+.header-mini {
+  -webkit-backdrop-filter: blur(4px);
+          backdrop-filter: blur(4px);
+}
+
+.mobile {
+  background-color: #fff;
+  transform: translateX(100%);
+  transition: 0.5s;
+}
+.mobile.open {
+  transform: translateX(0%);
+}
+.mobile .top-box .icon.ico svg {
+  animation: myAnii 1s ease-in-out forwards;
+}
+@keyframes myAnii {
+  from {
+    transform: rotate(180deg);
+  }
+  to {
+    transform: rotate(0deg);
+  }
+}
+.mobile ul li {
+  position: relative;
+  padding-left: 8px;
+}
+.mobile ul li a.before {
+  font-weight: 400;
+}
+.mobile ul li a.before::before {
+  height: 100%;
+  width: 100%;
+}
+.mobile ul li a.normal {
+  font-weight: 300;
+}
+.mobile ul li a::before {
+  content: "";
+  position: absolute;
+  border-left: 5px solid #E4C066;
+  border-top-left-radius: 5px;
+  border-bottom-left-radius: 5px;
+  height: 0%;
+  left: 0;
+  top: 0;
+}
+.mobile ul li ul li a::before {
+  display: none;
+}/*# sourceMappingURL=header.css.map */

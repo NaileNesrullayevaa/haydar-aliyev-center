@@ -1,0 +1,134 @@
+.header {
+    backdrop-filter: blur(4px);
+    ul {
+        li {
+            position: relative;
+            a {
+                &.before {
+                    font-weight: 400;
+
+                    &::before {
+                        width: 100%;
+                    }
+                }
+
+                &::before {
+                    content: '';
+                    position: absolute;
+                    border-bottom: 2px solid #E4C066;
+                    width: 0%;
+                    top: 240%;
+                }
+            }
+            ul {
+                li {
+                    a {
+                        &::before {
+                            display: none;
+                        }
+
+                        &.bold {
+                            font-weight: 400;
+
+
+                        }
+
+                        &.normal {
+                            font-weight: 300;
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+.header-mini {
+    backdrop-filter: blur(4px);
+
+}
+
+.mobile {
+    background-color: #fff;
+    transform: translateX(100%);
+    transition: 0.5s;
+
+
+
+    &.open {
+        transform: translateX(0%);
+
+
+    }
+
+    .top-box {
+        .icon {
+    
+            &.ico {
+                svg {
+                    animation: myAnii 1s ease-in-out forwards;
+                }   
+            }
+        }
+        @keyframes myAnii {
+            from {
+                transform: rotate(180deg);
+            }
+            to {
+                transform: rotate(0deg);
+            }
+        }
+
+    }
+
+    ul {
+        li {
+            position: relative;
+            padding-left: 8px;
+
+            a {
+          
+
+                &.before {
+                    font-weight: 400;
+
+                    &::before {
+                        height: 100%;
+                        width: 100%;
+                    }
+                }
+
+                &.normal {
+                    font-weight: 300;
+                }
+
+
+
+                &::before {
+                    content: '';
+                    position: absolute;
+                    border-left: 5px solid #E4C066;
+                    border-top-left-radius: 5px;
+                    border-bottom-left-radius: 5px;
+                    height: 0%;
+                    left: 0;
+                    top: 0;
+                }
+            }
+
+            ul {
+                li {
+                    a {
+
+                        &::before {
+                            display: none;
+                        }
+                    }
+                }
+            }
+
+
+
+        }
+    }
+}
