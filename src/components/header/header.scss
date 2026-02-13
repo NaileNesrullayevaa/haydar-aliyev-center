@@ -21,18 +21,17 @@
                 }
             }
             ul {
+                &::before {
+                    display: none;
+                }
                 li {
                     a {
                         &::before {
                             display: none;
                         }
-
                         &.bold {
                             font-weight: 400;
-
-
                         }
-
                         &.normal {
                             font-weight: 300;
                         }
@@ -42,32 +41,20 @@
         }
     }
 }
-
 .header-mini {
     backdrop-filter: blur(4px);
-
 }
-
 .mobile {
     background-color: #fff;
     transform: translateX(100%);
     transition: 0.5s;
-
-
-
     &.open {
         transform: translateX(0%);
-
-
     }
-
     .top-box {
         .icon {
-    
             &.ico {
-                svg {
-                    animation: myAnii 1s ease-in-out forwards;
-                }   
+                animation: myAnii 1s ease-in-out forwards;
             }
         }
         @keyframes myAnii {
@@ -78,32 +65,27 @@
                 transform: rotate(0deg);
             }
         }
-
     }
-
     ul {
         li {
             position: relative;
             padding-left: 8px;
-
             a {
-          
-
+                &.main{
+                    &::before{
+                        height: 18% !important;
+                    }
+                }
                 &.before {
                     font-weight: 400;
-
                     &::before {
                         height: 100%;
                         width: 100%;
                     }
                 }
-
                 &.normal {
                     font-weight: 300;
                 }
-
-
-
                 &::before {
                     content: '';
                     position: absolute;
@@ -115,20 +97,19 @@
                     top: 0;
                 }
             }
-
             ul {
+                &.active {
+                    display: block;
+                }
                 li {
                     a {
-
                         &::before {
-                            display: none;
+                            // display: none;
+                            // height: 0%;
                         }
                     }
                 }
             }
-
-
-
         }
     }
 }
